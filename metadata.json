@@ -1,0 +1,6 @@
+{
+  "name": "ScanAfrica",
+  "description": "An AI-powered barcode and supply chain authentication platform protecting consumers and manufacturers across Africa from counterfeit and expired products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
